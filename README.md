@@ -3,6 +3,7 @@ Papoose OSGi Configuration Admin Service
 <em>An OSGi Configuration Admin Service implementation.</em>
 
 [![Build](https://github.com/papoose/papoose-config/actions/workflows/build.yml/badge.svg)](https://github.com/papoose/papoose-config/actions/workflows/build.yml)
+[![Coverage Status](https://coveralls.io/repos/github/papoose/papoose-config/badge.svg?branch=master)](https://coveralls.io/github/papoose/papoose-config?branch=master)
 
 The Configuration Admin service is an important aspect of the deployment
 of an OSGi Service Platform. It allows an Operator to set the configuration
