@@ -23,11 +23,13 @@ public class ConfigurationImpl implements Configuration
         return null;  //Todo change body of implemented methods use File | Settings | File Templates.
     }
 
+    @SuppressWarnings("rawtypes")
     public Dictionary getProperties()
     {
         return null;  //Todo change body of implemented methods use File | Settings | File Templates.
     }
 
+    @SuppressWarnings("rawtypes")
     public void update(Dictionary properties) throws IOException
     {
         //Todo change body of implemented methods use File | Settings | File Templates.
