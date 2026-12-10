@@ -12,6 +12,7 @@ import org.osgi.service.cm.ConfigurationAdmin;
 
 
 /**
+ * The Papoose implementation of the OSGi Configuration Admin service.
  */
 public class ConfigurationAdminImpl implements ConfigurationAdmin
 {

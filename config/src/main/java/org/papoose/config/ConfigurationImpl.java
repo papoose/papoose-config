@@ -11,6 +11,7 @@ import org.osgi.service.cm.Configuration;
 
 
 /**
+ * The Papoose implementation of an OSGi Configuration Admin {@link Configuration} object.
  */
 public class ConfigurationImpl implements Configuration
 {
