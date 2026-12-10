@@ -20,43 +20,43 @@ public class ConfigurationImpl implements Configuration
 
     public String getPid()
     {
-        return null;  //Todo change body of implemented methods use File | Settings | File Templates.
+        return null;  // TODO: Implement this method.
     }
 
     @SuppressWarnings("rawtypes")
     public Dictionary getProperties()
     {
-        return null;  //Todo change body of implemented methods use File | Settings | File Templates.
+        return null;  // TODO: Implement this method.
     }
 
     @SuppressWarnings("rawtypes")
     public void update(Dictionary properties) throws IOException
     {
-        //Todo change body of implemented methods use File | Settings | File Templates.
+        // TODO: Implement this method.
     }
 
     public void delete() throws IOException
     {
-        //Todo change body of implemented methods use File | Settings | File Templates.
+        // TODO: Implement this method.
     }
 
     public String getFactoryPid()
     {
-        return null;  //Todo change body of implemented methods use File | Settings | File Templates.
+        return null;  // TODO: Implement this method.
     }
 
     public void update() throws IOException
     {
-        //Todo change body of implemented methods use File | Settings | File Templates.
+        // TODO: Implement this method.
     }
 
     public void setBundleLocation(String bundleLocation)
     {
-        //Todo change body of implemented methods use File | Settings | File Templates.
+        // TODO: Implement this method.
     }
 
     public String getBundleLocation()
     {
-        return null;  //Todo change body of implemented methods use File | Settings | File Templates.
+        return null;  // TODO: Implement this method.
     }
 }

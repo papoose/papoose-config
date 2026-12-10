@@ -21,26 +21,26 @@ public class ConfigurationAdminImpl implements ConfigurationAdmin
 
     public Configuration createFactoryConfiguration(String factoryPid) throws IOException
     {
-        return null;  //Todo change body of implemented methods use File | Settings | File Templates.
+        return null;  // TODO: Implement this method.
     }
 
     public Configuration createFactoryConfiguration(String factoryPid, String location) throws IOException
     {
-        return null;  //Todo change body of implemented methods use File | Settings | File Templates.
+        return null;  // TODO: Implement this method.
     }
 
     public Configuration getConfiguration(String pid, String location) throws IOException
     {
-        return null;  //Todo change body of implemented methods use File | Settings | File Templates.
+        return null;  // TODO: Implement this method.
     }
 
     public Configuration getConfiguration(String pid) throws IOException
     {
-        return null;  //Todo change body of implemented methods use File | Settings | File Templates.
+        return null;  // TODO: Implement this method.
     }
 
     public Configuration[] listConfigurations(String filter) throws IOException, InvalidSyntaxException
     {
-        return new Configuration[0];  //Todo change body of implemented methods use File | Settings | File Templates.
+        return new Configuration[0];  // TODO: Implement this method.
     }
 }
