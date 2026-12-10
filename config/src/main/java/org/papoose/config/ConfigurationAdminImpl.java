@@ -12,7 +12,6 @@ import org.osgi.service.cm.ConfigurationAdmin;
 
 
 /**
- * @version $Revision: $ $Date: $
  */
 public class ConfigurationAdminImpl implements ConfigurationAdmin
 {

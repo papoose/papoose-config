@@ -21,7 +21,6 @@ import org.osgi.framework.BundleContext;
 
 
 /**
- * @version $Revision: $ $Date: $
  */
 @RunWith(JUnit4TestRunner.class)
 public class ConfigAdminImplTest

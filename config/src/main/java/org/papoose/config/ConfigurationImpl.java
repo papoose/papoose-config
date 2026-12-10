@@ -11,7 +11,6 @@ import org.osgi.service.cm.Configuration;
 
 
 /**
- * @version $Revision: $ $Date: $
  */
 public class ConfigurationImpl implements Configuration
 {
