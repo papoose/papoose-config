@@ -23,11 +23,13 @@ public class ConfigurationImpl implements Configuration {
         return null; // TODO: Implement this method.
     }
 
+    @Override
     @SuppressWarnings("rawtypes")
     public void update(Dictionary properties) throws IOException {
         // TODO: Implement this method.
     }
 
+    @Override
     public void delete() throws IOException {
         // TODO: Implement this method.
     }
@@ -36,10 +38,12 @@ public class ConfigurationImpl implements Configuration {
         return null; // TODO: Implement this method.
     }
 
+    @Override
     public void update() throws IOException {
         // TODO: Implement this method.
     }
 
+    @Override
     public void setBundleLocation(String bundleLocation) {
         // TODO: Implement this method.
     }

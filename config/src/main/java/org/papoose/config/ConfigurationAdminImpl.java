@@ -15,23 +15,28 @@ public class ConfigurationAdminImpl implements ConfigurationAdmin {
     private static final String CLASS_NAME = ConfigurationAdminImpl.class.getName();
     private static final Logger LOGGER = Logger.getLogger(CLASS_NAME);
 
+    @Override
     public Configuration createFactoryConfiguration(String factoryPid) throws IOException {
         return null; // TODO: Implement this method.
     }
 
+    @Override
     public Configuration createFactoryConfiguration(String factoryPid, String location)
             throws IOException {
         return null; // TODO: Implement this method.
     }
 
+    @Override
     public Configuration getConfiguration(String pid, String location) throws IOException {
         return null; // TODO: Implement this method.
     }
 
+    @Override
     public Configuration getConfiguration(String pid) throws IOException {
         return null; // TODO: Implement this method.
     }
 
+    @Override
     public Configuration[] listConfigurations(String filter)
             throws IOException, InvalidSyntaxException {
         return new Configuration[0]; // TODO: Implement this method.
