@@ -3,44 +3,37 @@
 
 package org.papoose.config;
 
-import java.io.IOException;
-import java.util.logging.Logger;
-
 import org.osgi.framework.InvalidSyntaxException;
 import org.osgi.service.cm.Configuration;
 import org.osgi.service.cm.ConfigurationAdmin;
 
+import java.io.IOException;
+import java.util.logging.Logger;
 
-/**
- * The Papoose implementation of the OSGi Configuration Admin service.
- */
-public class ConfigurationAdminImpl implements ConfigurationAdmin
-{
-    private final static String CLASS_NAME = ConfigurationAdminImpl.class.getName();
-    private final static Logger LOGGER = Logger.getLogger(CLASS_NAME);
+/** The Papoose implementation of the OSGi Configuration Admin service. */
+public class ConfigurationAdminImpl implements ConfigurationAdmin {
+    private static final String CLASS_NAME = ConfigurationAdminImpl.class.getName();
+    private static final Logger LOGGER = Logger.getLogger(CLASS_NAME);
 
-    public Configuration createFactoryConfiguration(String factoryPid) throws IOException
-    {
-        return null;  // TODO: Implement this method.
+    public Configuration createFactoryConfiguration(String factoryPid) throws IOException {
+        return null; // TODO: Implement this method.
     }
 
-    public Configuration createFactoryConfiguration(String factoryPid, String location) throws IOException
-    {
-        return null;  // TODO: Implement this method.
+    public Configuration createFactoryConfiguration(String factoryPid, String location)
+            throws IOException {
+        return null; // TODO: Implement this method.
     }
 
-    public Configuration getConfiguration(String pid, String location) throws IOException
-    {
-        return null;  // TODO: Implement this method.
+    public Configuration getConfiguration(String pid, String location) throws IOException {
+        return null; // TODO: Implement this method.
     }
 
-    public Configuration getConfiguration(String pid) throws IOException
-    {
-        return null;  // TODO: Implement this method.
+    public Configuration getConfiguration(String pid) throws IOException {
+        return null; // TODO: Implement this method.
     }
 
-    public Configuration[] listConfigurations(String filter) throws IOException, InvalidSyntaxException
-    {
-        return new Configuration[0];  // TODO: Implement this method.
+    public Configuration[] listConfigurations(String filter)
+            throws IOException, InvalidSyntaxException {
+        return new Configuration[0]; // TODO: Implement this method.
     }
 }
