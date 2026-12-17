@@ -3,7 +3,6 @@ Papoose OSGi Configuration Admin Service
 <em>An OSGi Configuration Admin Service implementation.</em>
 
 [![Build](https://github.com/papoose/papoose-config/actions/workflows/build.yml/badge.svg)](https://github.com/papoose/papoose-config/actions/workflows/build.yml)
-[![Coverage Status](https://coveralls.io/repos/github/papoose/papoose-config/badge.svg?branch=master)](https://coveralls.io/github/papoose/papoose-config?branch=master)
 [![TCK](https://img.shields.io/endpoint?url=https://papoose.github.io/papoose-tck/papoose-config/tck.json)](https://github.com/papoose/papoose-tck/blob/gh-pages/papoose-config/STATUS.md)
 [![TCK + tests coverage](https://img.shields.io/endpoint?url=https://papoose.github.io/papoose-tck/papoose-config/coverage.json)](https://github.com/papoose/papoose-tck/blob/gh-pages/papoose-config/STATUS.md)
 
